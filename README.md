@@ -26,12 +26,6 @@ I am a developer driven by system architecture efficiency and performance. My co
 - 🚀 Philosophy: Building functional, well-structured tools that solve real-world problems through advanced logic and optimized performance.  
 
 
-</td><td valign="top" width="50%">
-
-
-
-</td></tr></table>  
-
 <br/>  
 
 
